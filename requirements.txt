@@ -1,4 +1,4 @@
-Django==4.2.16
+Django==4.2.30
 asgiref==3.8.1
 djangorestframework==3.15.1
 django-prometheus==2.2.0
